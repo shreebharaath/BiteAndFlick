@@ -1,0 +1,6 @@
+id,type,name,area,category,price,rating,tag,description,address,hours,image,video,review,published
+F001,food,Murugan Idli Shop,T. Nagar,South Indian,180,4.4,COMFORT FOOD,"A classic tiffin stop for soft idlis, crisp dosas and a dependable South Indian breakfast.","T. Nagar, Chennai",Confirm outlet timings,,,Verify details before publishing,TRUE
+F002,food,The Brew Room,Alwarpet,Cafe,650,4.3,SLOW AFTERNOON,"A relaxed cafe pick for coffee, conversation and a longer catch-up.","Alwarpet, Chennai",Check current hours,,,Verify menu and prices,TRUE
+F003,food,Sowcarpet Street Food Trail,Sowcarpet,Street food,250,4.5,POCKET FRIENDLY,"A lively food walk idea with chaat, snacks and sweets across the neighbourhood.","Sowcarpet, Chennai",Verify individual shop hours,,,"Neighbourhood trail, not one venue",TRUE
+M001,movie,The Dark Knight,OTT / Rewatch,Crime · Drama,149,9.0,WORTH A REWATCH,A gripping superhero crime saga with a tense story and memorable performances.,OTT availability varies,152 min · English,,,Verify current streaming availability,TRUE
+M002,movie,Jigarthanda DoubleX,OTT / Rewatch,Tamil · Action,149,8.0,TAMIL CINEMA,"A stylish Tamil film blending action, western influences and a story about cinema itself.",OTT availability varies,172 min · Tamil,,,Verify current streaming availability,TRUE
